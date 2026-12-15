@@ -1,0 +1,15 @@
+{
+  "name": "SKZOO 首尔跨年演唱会行程助手",
+  "short_name": "SKZOO 首尔",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5EDE1",
+  "theme_color": "#435956",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
